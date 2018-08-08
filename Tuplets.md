@@ -186,8 +186,8 @@ public struct NoteDuration {
 ```
 
 ## Sources
-http://www2.siba.fi/muste1/index.php?id=100&la=en
-https://usermanuals.finalemusic.com/Finale2014Mac/Content/Finale/TPDLG.htm
-https://usermanuals.finalemusic.com/Finale2014Mac/Content/Finale/SIMPLETUPLETS.htm
-https://musescore.org/en/handbook/tuplet
-http://www.rpmseattle.com/of_note/create-a-tuplet-of-any-ratio-in-sibelius/
+http://www2.siba.fi/muste1/index.php?id=100&la=en  
+https://usermanuals.finalemusic.com/Finale2014Mac/Content/Finale/TPDLG.htm  
+https://usermanuals.finalemusic.com/Finale2014Mac/Content/Finale/SIMPLETUPLETS.htm  
+https://musescore.org/en/handbook/tuplet  
+http://www.rpmseattle.com/of_note/create-a-tuplet-of-any-ratio-in-sibelius/  
